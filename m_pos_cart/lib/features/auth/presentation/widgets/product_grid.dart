@@ -35,7 +35,7 @@ class ProductGrid extends StatelessWidget {
             children: [
               Expanded(child: Image.asset(product.image)),
               Text(product.name),
-              Text('₹${product.price}'),
+              Text('\$${product.price}'),
               ElevatedButton(
                 onPressed: () => onAdd(product),
                 child: const Text('Add'),

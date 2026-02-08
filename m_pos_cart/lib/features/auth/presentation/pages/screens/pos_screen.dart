@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:m_pos_cart/core/widgets/Item_list.dart';
+import 'package:m_pos_cart/core/widgets/item_list.dart';
 import 'package:m_pos_cart/core/widgets/cart_model.dart';
 import 'package:m_pos_cart/core/widgets/logo_widget.dart';
 import 'package:m_pos_cart/core/widgets/product_model.dart';
@@ -67,12 +67,9 @@ class _PosScreenState extends State<PosScreen> {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                /// LEFT → LOGO
-                const LogoWidget(),
-
-                /// RIGHT → ICON BUTTONS
-                Row(
-                  children: [
+                 const LogoWidget(),
+                  Row(
+                    children: [
                     IconButton(
                       icon: const Icon(Icons.language),
                       onPressed: () {},

@@ -41,12 +41,12 @@ final List<Product> allProducts = [
     name: 'Potato Chips',
     price: 60,
     image: 'lib/assets/images/PotatoChips.webp',
-    category: 'Meals',
+    category: 'Snack',
   ),
   Product(
     name: 'Croissant',
     price: 40,
     image: 'lib/assets/images/Croissant.webp',
-    category: 'Meals',
+    category: 'Snack',
   ),
 ];

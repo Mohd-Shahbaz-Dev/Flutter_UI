@@ -34,7 +34,7 @@ class CartPanel extends StatelessWidget {
 
                 return ListTile(
                   title: Text(item.product.name),
-                  subtitle: Text('₹${item.product.price}'),
+                  subtitle: Text('\$${item.product.price * item.quantity}'),
                   trailing: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [

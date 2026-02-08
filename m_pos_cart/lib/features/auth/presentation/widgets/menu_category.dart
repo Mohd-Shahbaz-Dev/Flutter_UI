@@ -12,7 +12,7 @@ class MenuCategoryRow extends StatefulWidget {
 class _MenuCategoryRowState extends State<MenuCategoryRow> {
   int selectedIndex = 0;
 
-  final categories = ['all', 'Meals', 'Beverages'];
+  final categories = ['all', 'Meals', 'Beverages','Snack'];
 
   @override
   Widget build(BuildContext context) {
