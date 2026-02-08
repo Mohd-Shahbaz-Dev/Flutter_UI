@@ -25,4 +25,28 @@ final List<Product> allProducts = [
     image: 'lib/assets/images/Espresso.webp',
     category: 'Beverages',
   ),
+  Product(
+    name: 'Orange Juice',
+    price: 80,
+    image: 'lib/assets/images/OrangeJuice.webp',
+    category: 'Beverages',
+  ),
+  Product(
+    name: 'Muffin',
+    price: 200,
+    image: 'lib/assets/images/Muffin.webp',
+    category: 'Meals',
+  ),
+  Product(
+    name: 'Potato Chips',
+    price: 60,
+    image: 'lib/assets/images/PotatoChips.webp',
+    category: 'Meals',
+  ),
+  Product(
+    name: 'Croissant',
+    price: 40,
+    image: 'lib/assets/images/Croissant.webp',
+    category: 'Meals',
+  ),
 ];
